@@ -556,6 +556,9 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[X (Twitter)](https://github.com/mbelinky/x-mcp-server)** - Enhanced MCP server for Twitter/X with OAuth 2.0 support, v2 API media uploads, smart v1.1 fallbacks, and comprehensive rate limiting. Post tweets with text/media, search, and delete tweets programmatically.
 
 ### Search & Web
+- **[LeadMagic](https://github.com/LeadMagic/leadmagic-openai)** - Research B2B accounts, find and validate work emails, and enrich LeadMagic Tables through OAuth. [Website](https://leadmagic.io)
+
+
 
 - **[Agentset](https://github.com/agentset-ai/mcp-server)** - RAG MCP for your [Agentset](https://agentset.ai/) data.
 - **[Bing Webmaster Tools](https://github.com/isiahw1/mcp-server-bing-webmaster)** - MCP server for Bing Webmaster Tools API integration providing access to search analytics, site management, URL submission, and SEO insights
