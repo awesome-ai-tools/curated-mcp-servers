@@ -258,7 +258,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[RevenueCat](https://www.revenuecat.com/docs/tools/mcp/overview)** - Manage your In-app-purchases in [RevenueCat](https://www.revenuecat.com) without leaving your AI coding environment.
 - **[Square](https://github.com/square/square-mcp-server)** - A Model Context Protocol (MCP) server for square
 - **[Stripe](https://github.com/stripe/agent-toolkit)** - Interact with Stripe API
-- **[The Trusted Prop](https://github.com/TheTrustedProp/prop-firm-research-mcp)** - Compare prop firm rules, check dated sources and calculate best-day consistency and drawdown. [Website](https://thetrustedprop.com/ai)
+- **[The Trusted Prop](https://github.com/TheTrustedProp/prop-firm-research-mcp)** - Track verified prop firm rule changes, check dated sources and calculate best-day consistency and drawdown. [Website](https://thetrustedprop.com/ai)
 - **[Thirdweb](https://github.com/thirdweb-dev/ai/tree/main/python/thirdweb-mcp)** - Read/write to over 2k blockchains, enabling data querying, contract analysis/deployment, and transaction execution, powered by [Thirdweb](https://thirdweb.com/)
 - **[Token Metrics](https://github.com/token-metrics/mcp)** - [Token Metrics](https://www.tokenmetrics.com/) integration for fetching real-time crypto market data, trading signals, price predictions, and advanced analytics.
 - **[Trade Agent](https://github.com/Trade-Agent/trade-agent-mcp)** - Execute stock and crypto trades via [Trade Agent](https://thetradeagent.ai/)
