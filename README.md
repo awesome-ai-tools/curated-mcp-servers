@@ -309,6 +309,7 @@ Official integrations are maintained by companies building production ready MCP 
 
 - **[Agile Luminary](https://github.com/AgileLuminary/mcp-agile-luminary)** - Simpler Project Management - send [Agile Luminary](https://agileluminary.com) stories straight to your IDE
 - **[Audiense Insights](https://github.com/AudienseCo/mcp-audiense-insights)** - Marketing insights and audience analysis from [Audiense](https://www.audiense.com/products/audiense-insights) reports, covering demographic, cultural, influencer, and content engagement analysis.
+- **[Autotouch AI](https://github.com/Autotouch-AI/autotouch-mcp)** - Official MCP server for [Autotouch AI](https://www.autotouch.ai) (`https://app.autotouch.ai/api/connected-apps/mcp`) enabling AI assistants to query Research Tables, enrich verified B2B contacts, draft multichannel outreach with human-in-the-loop approval before it goes out, and sync with Attio & HubSpot.
 - **[Box](https://github.com/box-community/mcp-server-box)** - Interact with the Intelligent Content Management platform through Box AI.
 - **[Bucket](https://github.com/bucketco/bucket-javascript-sdk/tree/main/packages/cli#model-context-protocol)** - Flag features, manage company data, and control feature access using [Bucket](https://bucket.co)
 - **[Buildable](https://github.com/chunkydotdev/bldbl-mcp)** - Official MCP server for Buildable AI-powered development platform. Enables AI assistants to manage tasks, track progress, get project context, and collaborate with humans on software projects.
