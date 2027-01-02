@@ -323,6 +323,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Make](https://github.com/integromat/make-mcp-server)** - Turn your [Make](https://www.make.com/) scenarios into callable tools for AI assistants.
 - **[Mercado Libre](https://mcp.mercadolibre.com/)** - Mercado Libre's official MCP server, offering tools to interact with our marketplace, simplifying tasks and product integration.
 - **[Notion](https://github.com/makenotion/notion-mcp-server)** - Notion official MCP server
+- **[obop](https://github.com/SpaceCorps/obop)** - Search CRM leads, review draft invoices and request human approval to post an invoice over stdio or Streamable HTTP. [Website](https://obop.dev)
 - **[Pearl](https://mcp.pearl.com)** - Official MCP Server to interact with Pearl API. Connect your AI Agents with 12,000+ certified experts instantly.
 - **[Pearch](https://github.com/Pearch-ai/mcp_pearch)** - Best people search engine that reduces the time spent on talent discovery.
 - **[Plane](https://github.com/makeplane/plane-mcp-server)** - The official Plane MCP server provides integration with Plane APIs, enabling full AI automation of Plane projects, work items, cycles and more.
